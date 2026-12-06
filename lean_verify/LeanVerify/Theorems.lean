@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hummingbird_quantum_frequency_reentrancy_blocked
+#print axioms hummingbird_quantum_frequency_underpaid_rejected
+#print axioms hummingbird_quantum_frequency_zero_owner_rejected
+#print axioms hummingbird_quantum_frequency_mint_preserves_cap
+#print axioms hummingbird_quantum_frequency_mint_conserves_supply_diff
+end LeanVerify
